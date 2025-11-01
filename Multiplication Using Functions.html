@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+    <title>Document</title>
+</head>
+<body>
+    <h1>Multiplication Using Functions</h1>
+
+    <button onclick="multiply(2345)">click to multiply 2345 & 34328363 </button>
+    
+    <h3><p id="result"></p></h3>
+    <script>
+       function multiply(a,b)
+        {
+            if(b === undefined)
+            {
+            alert ("The value of bis undefined");
+            b = 34328637
+            }
+        
+            var result = a * b;
+
+            document.getElementById("result").innerHTML = result;
+        }
+           
+
+    
+    </script>
+    
+</body>
+</html>
